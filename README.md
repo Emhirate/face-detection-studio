@@ -136,7 +136,7 @@ face-detection-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://www.github.com/Emhirate/face-detection-studio/
 ```
 
 ### 2. Navigate into the Project Directory
@@ -256,8 +256,8 @@ The goal of Face Detection Studio was to transform a computer vision technique i
 
 **Azeez Idris Dolapo**
 
-- GitHub: github.com/emhirate
-- LinkedIn: [https://www.linkedin.com/in/idris-azeez/](https://www.linkedin.com/in/idris-azeez/)
+- GitHub: [Emhirate](https://www.github.com/Emhirate/)
+- LinkedIn: [Azeez Idris](https://www.linkedin.com/in/idris-azeez/)
 - Email: idazeez350\@gmail.com
 
 ## 📄 License
