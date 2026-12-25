@@ -34,16 +34,14 @@ The application provides two main detection workflows:
 
 Upload an image and view the original alongside the annotated result. Detected faces are highlighted with bounding boxes.
 
-> `docs/outputs/image-upload.png`
-> 
-<img src="outputs/image-upload.png" alt="Image Upload" width="500">
+<img src="outputs/image-upload.png" alt="Image Upload" width="700">
 
 
 ### 2. Live Camera
 
 Access your browser camera through the Streamlit interface and start or stop the video stream.
->
-> `outputs/live-camera.png`
+
+<img src="outputs/live-camera.png" alt="Live Camera" width="700">
 
 ## 🛠️ Technologies Used
 
