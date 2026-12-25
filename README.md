@@ -4,6 +4,9 @@
 
 Face Detection Studio detects human faces in uploaded images and live browser-camera frames using the **Viola–Jones approach with OpenCV Haar Cascade classifiers**. It provides an interactive interface for adjusting detection parameters, visualizing detected faces, and downloading annotated images.
 
+**Live Application:** [Face Detection Studio](https://face-detection-studio.streamlit.app/)
+
+---
 
 ## 📸 Project Overview
 
@@ -11,7 +14,7 @@ Face Detection Studio brings a classical computer vision technique into a practi
 
 Users can upload an image or use their browser camera to detect faces. Detected faces are highlighted with configurable bounding boxes, and processed images can be downloaded for later use.
 
-The project was developed with an emphasis on modular architecture, input validation, maintainability, logging, and automated testing.
+The project was developed with an emphasis on modular architecture, input validation, maintainability, logging, automated testing, and cloud deployment.
 
 ## ✨ Features
 
@@ -25,6 +28,7 @@ The project was developed with an emphasis on modular architecture, input valida
 - **Input Validation:** Validate image dimensions, channels, and data types.
 - **Logging:** Record processing events and capture errors for debugging.
 - **Automated Testing:** Test important preprocessing and pipeline behaviors.
+- **Cloud Deployment:** Deploy and access the application online through Streamlit Community Cloud.
 
 ## 🖥️ Application Preview
 
@@ -34,14 +38,13 @@ The application provides two main detection workflows:
 
 Upload an image and view the original alongside the annotated result. Detected faces are highlighted with bounding boxes.
 
-<img src="outputs/image-upload.png" alt="Image Upload" width="700">
-
+<img src="outputs/image-upload.png" alt="Face Detection Studio Image Upload" width="700">
 
 ### 2. Live Camera
 
 Access your browser camera through the Streamlit interface and start or stop the video stream.
 
-<img src="outputs/live-camera.png" alt="Live Camera" width="700">
+<img src="outputs/live-camera.png" alt="Face Detection Studio Live Camera" width="700">
 
 ## 🛠️ Technologies Used
 
@@ -55,6 +58,7 @@ Access your browser camera through the Streamlit interface and start or stop the
 | streamlit-webrtc | Browser-camera streaming            |
 | Pytest           | Automated testing                   |
 | PyAV             | Video frame processing              |
+| Pillow           | Image handling                      |
 
 ## 🧠 How It Works
 
@@ -83,7 +87,7 @@ The application uses a default scale factor of `1.1` and minimum neighbors of `3
 The project separates the user interface from the core detection logic to improve reusability and maintainability.
 
 ```text
-face-detection-system/
+face-detection-studio/
 │
 ├── app.py
 │
@@ -103,7 +107,9 @@ face-detection-system/
 │   └── sample_images/
 │
 ├── outputs/
-│   └── .gitkeep
+│   ├── .gitkeep
+│   ├── image-upload.png
+│   └── live-camera.png
 │
 ├── notebooks/
 │   └── face_detection_lecture_notes.ipynb
@@ -136,13 +142,13 @@ face-detection-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://www.github.com/Emhirate/face-detection-studio/
+git clone https://github.com/Emhirate/face-detection-studio.git
 ```
 
 ### 2. Navigate into the Project Directory
 
 ```bash
-cd face-detection-system
+cd face-detection-studio
 ```
 
 ### 3. Create a Virtual Environment
@@ -172,7 +178,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## ▶️ Running the Application
+## ▶️ Running the Application Locally
 
 From the project root directory, run:
 
@@ -180,9 +186,15 @@ From the project root directory, run:
 streamlit run app.py
 ```
 
+From your browser, run:
+```bash
+https://face-detection-studio.streamlit.app/
+```
+
 Streamlit will provide a local application address in your terminal. Open that address in your browser.
 
-For live camera access, allow the browser's camera permission when prompted. Localhost is supported for local development; a hosted deployment generally requires HTTPS and a working WebRTC network connection.
+For live camera access, allow the browser's camera permission when prompted.
+
 
 ## 🧪 Running the Tests
 
@@ -221,7 +233,8 @@ Several improvements were introduced beyond the initial implementation:
 - A consecutive-frame consistency check to reduce transient false detections in webcam mode.
 - Automated tests for core functionality.
 - Improved code organization and type annotations.
-- A redesigned Streamlit interface while preserving the existing detection functionality.
+- A redesigned Streamlit interface while preserving existing detection functionality.
+- Cloud deployment preparation through dependency management and GitHub integration.
 
 ## ⚠️ Limitations
 
@@ -240,7 +253,7 @@ Potential future development includes:
 - Improve detection robustness under challenging lighting and viewing angles.
 - Add performance benchmarking.
 - Improve webcam feedback and tracking behavior.
-- Deploy the application for public access.
+- Expand automated test coverage.
 
 ## 🔒 Face Detection vs. Face Recognition
 
@@ -250,7 +263,7 @@ It identifies the locations of faces within an image or video frame. It does not
 
 ## 🎯 Project Goal
 
-The goal of Face Detection Studio was to transform a computer vision technique into a structured, interactive application while demonstrating practical skills in Python development, OpenCV, modular software design, interface development, debugging, and automated testing.
+The goal of Face Detection Studio was to transform a computer vision technique into a structured, interactive application while demonstrating practical skills in Python development, OpenCV, modular software design, interface development, debugging, automated testing, and application deployment.
 
 ## 👨‍💻 Author
 
@@ -258,7 +271,7 @@ The goal of Face Detection Studio was to transform a computer vision technique i
 
 - GitHub: [Emhirate](https://www.github.com/Emhirate/)
 - LinkedIn: [Azeez Idris](https://www.linkedin.com/in/idris-azeez/)
-- Email: idazeez350\@gmail.com
+- Email: [idazeez350@gmail.com](mailto\:idazeez350@gmail.com)
 
 ## 📄 License
 
